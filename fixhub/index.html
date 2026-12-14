@@ -1,0 +1,1459 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Автосервис FIXHUB в Ржеве — Честная диагностика, ТО и сложный ремонт</title>
+  <meta
+    name="description"
+    content="Автосервис FIXHUB в г. Ржев (Зубцовское шоссе, 99). Рейтинг 5.0 на Яндекс.Картах, награда «Хорошее место 2026». Замена масла от 800 ₽, диагностика, капремонт, сложные Ford и Peugeot, аквабластинг и доставка авто на буксире."
+  />
+  <meta name="theme-color" content="#0E1116" />
+
+  <!-- Google Fonts: Manrope + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Strictly Relative Stylesheet (Pure CSS, no build step) -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- =======================================================================
+       1. STICKY HEADER
+       ======================================================================= -->
+  <header id="siteHeader" class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Автосервис FIXHUB — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.7 6.3a4 4 0 0 0 5 5l-9.2 9.2a2.1 2.1 0 0 1-3-3l9.2-9.2a4 4 0 0 0-2-2Z" />
+            <circle cx="8.5" cy="15.5" r="0.8" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">FIX<span>HUB</span></span>
+          <span class="brand-sub">Автосервис · Ржев</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <a href="#services" class="nav-link">Услуги</a>
+        <a href="#calculator" class="nav-link">Калькулятор</a>
+        <a href="#advantages" class="nav-link">Преимущества</a>
+        <a href="#reviews" class="nav-link">Отзывы</a>
+        <a href="#contacts" class="nav-link">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+79956921269" class="header-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff6b00" stroke-width="2.2">
+            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z" />
+          </svg>
+          <span>+7 (995) 692-12-69</span>
+        </a>
+
+        <button
+          type="button"
+          class="btn btn-primary btn-sm header-cta"
+          data-open-booking
+          data-issue="Запись на диагностику"
+        >
+          Записаться
+        </button>
+
+        <button
+          id="mobileMenuOpen"
+          type="button"
+          class="burger-btn"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M8 17h12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Over Menu -->
+  <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+    <div id="mobileMenuBackdrop" class="mobile-backdrop"></div>
+    <aside class="mobile-drawer">
+      <div>
+        <div class="mobile-drawer-head">
+          <span class="brand-name">FIX<span>HUB</span></span>
+          <button id="mobileMenuClose" type="button" class="close-icon-btn" aria-label="Закрыть меню">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="mobile-nav">
+          <a href="#services" class="mobile-nav-link">Услуги и цены</a>
+          <a href="#calculator" class="mobile-nav-link">Калькулятор стоимости</a>
+          <a href="#advantages" class="mobile-nav-link">Почему FIXHUB</a>
+          <a href="#reviews" class="mobile-nav-link">Отзывы 5.0</a>
+          <a href="#contacts" class="mobile-nav-link">Контакты и карта</a>
+        </nav>
+      </div>
+
+      <div class="mobile-drawer-foot">
+        <p class="mobile-drawer-addr">
+          г. Ржев, Зубцовское шоссе, 99<br />
+          Район ост. «Мясокомбинат» · Огромная парковка
+        </p>
+        <a href="tel:+79956921269" class="mobile-drawer-phone">+7 (995) 692-12-69</a>
+        <button
+          type="button"
+          class="btn btn-primary btn-full mobile-nav-link"
+          data-open-booking
+          data-issue="Запись на диагностику"
+        >
+          Записаться на диагностику
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <main id="top">
+    <!-- =====================================================================
+         2. HERO SECTION (Flagship Industrial First Screen)
+         ===================================================================== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left Offer Column -->
+          <div>
+            <div class="hero-badge">
+              <span class="hero-badge-star">★</span>
+              <span>5.0 на&nbsp;Яндекс.Картах • Хорошее&nbsp;место&nbsp;2026</span>
+            </div>
+
+            <h1 class="hero-title">
+              Честный автосервис <span class="accent">в&nbsp;Ржеве</span>: от&nbsp;планового&nbsp;ТО до&nbsp;сложных ремонтов
+            </h1>
+
+            <p class="hero-subtitle">
+              Берёмся за сложные задачи, <strong>Ford</strong> и <strong>Peugeot</strong>. Прозрачная смета без навязывания лишнего, быстрый заказ запчастей и собственная доставка неисправного авто на буксире.
+            </p>
+
+            <div class="hero-ctas">
+              <button
+                type="button"
+                class="btn btn-primary"
+                data-open-booking
+                data-issue="Запись на диагностику автомобиля"
+              >
+                <span>Записаться на диагностику</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+
+              <a href="#calculator" class="btn btn-secondary">
+                <span>Рассчитать стоимость</span>
+              </a>
+            </div>
+
+            <div class="hero-meta-strip">
+              <span class="hero-meta-item">
+                <span class="hero-meta-dot"></span>
+                <span>Зубцовское шоссе, 99 (ост. «Мясокомбинат»)</span>
+              </span>
+              <span class="hero-meta-item">
+                <span class="hero-meta-dot"></span>
+                <span>Карта · СБП · Наличные · Безнал</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Atmospheric Workshop Visual -->
+          <div class="hero-visual">
+            <div class="hero-frame">
+              <div class="hero-photo-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1400&q=85"
+                  alt="Современный бокс и профессиональная диагностика автомобиля в автосервисе FIXHUB"
+                  class="hero-photo"
+                />
+                <div class="hero-photo-overlay"></div>
+
+                <div class="hero-photo-top">
+                  <span class="hero-chip">
+                    <span class="hero-meta-dot"></span>
+                    <span>Ford &amp; Peugeot Experts</span>
+                  </span>
+                  <span class="hero-chip">Аквабластинг</span>
+                </div>
+
+                <div class="hero-photo-bottom">
+                  <div>
+                    <div class="hero-photo-label">FIXHUB · г. Ржев</div>
+                    <div class="hero-photo-val">Европа, Азия, Китай и РФ авто</div>
+                  </div>
+                  <div class="hero-photo-score">
+                    <strong>5.0 ★</strong>
+                    <span>100% позитив</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Compact Hero Fact Cards -->
+        <div class="hero-facts">
+          <div class="fact-card">
+            <div class="fact-value">5.0 <span class="amber">★★★★★</span></div>
+            <p class="fact-label">Рейтинг на Яндекс.Картах · Хорошее место 2026</p>
+          </div>
+
+          <div class="fact-card">
+            <div class="fact-value">от 800 ₽</div>
+            <p class="fact-label">Замена масла и честное плановое ТО</p>
+          </div>
+
+          <div class="fact-card">
+            <div class="fact-value">Ford &amp; Peugeot</div>
+            <p class="fact-label">Свои мастера по сложным маркам и проектам</p>
+          </div>
+
+          <div class="fact-card">
+            <div class="fact-value">Парковка и буксир</div>
+            <p class="fact-label">Огромная стоянка и доставка неисправного авто</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. SERVICES WITH INTERACTIVE TABS
+         ===================================================================== -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Услуги автосервиса</span>
+            <h2 class="section-title">От замены масла до капитального ремонта и аквабластинга</h2>
+          </div>
+          <p class="section-desc">
+            Обслуживаем европейские, японские, корейские, китайские и отечественные авто. Работаем честно: согласуем объём и цену до начала ремонта.
+          </p>
+        </div>
+
+        <!-- 4 Interactive Category Tabs -->
+        <div role="tablist" aria-label="Категории услуг FIXHUB" class="tabs-bar" data-reveal>
+          <button type="button" role="tab" aria-selected="true" data-tab-target="tab-to" class="tab-btn">
+            ТО и диагностика
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-tab-target="tab-engine" class="tab-btn">
+            Двигатель и КПП
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-tab-target="tab-chassis" class="tab-btn">
+            Ходовая и рулевое
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-tab-target="tab-special" class="tab-btn">
+            Спецработы и сервис
+          </button>
+        </div>
+
+        <!-- TAB 1: ТО и диагностика -->
+        <div id="tab-to" role="tabpanel" class="tab-panel">
+          <div class="services-grid">
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z" />
+                    </svg>
+                  </span>
+                  <span class="service-tag hot">Популярно</span>
+                </div>
+                <h3 class="service-title">Замена масла</h3>
+                <p class="service-desc">
+                  Замена масла в двигателе и масляного фильтра с проверкой уровней рабочих жидкостей и осмотром на течи.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price accent">от 800 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Замена масла (от 800 ₽)">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M9 11l3 3L22 4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Регламент</span>
+                </div>
+                <h3 class="service-title">Полное плановое ТО</h3>
+                <p class="service-desc">
+                  Комплексная замена фильтров, свечей, ремней и технических жидкостей строго по регламенту вашего автомобиля.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 2 500 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Полное плановое ТО (от 2 500 ₽)">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="2" y="4" width="20" height="14" rx="2" />
+                      <path d="M8 20h8M12 18v2M7 11l3-2 2 3 3-4 2 2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Точность</span>
+                </div>
+                <h3 class="service-title">Компьютерная диагностика</h3>
+                <p class="service-desc">
+                  Глубокое чтение блоков управления, параметров впрыска, датчиков и реальных причин ошибок — без гадания на кофейной гуще.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 1 000 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Компьютерная диагностика (от 1 000 ₽)">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="7" />
+                      <path d="M21 21l-4.35-4.35" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Камера HD</span>
+                </div>
+                <h3 class="service-title">Эндоскопия двигателя</h3>
+                <p class="service-desc">
+                  Осмотр стенок цилиндров, клапанов и катализатора на задиры и нагар без разбора мотора — идеально перед покупкой или ремонтом.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 2 000 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Эндоскопия двигателя (от 2 000 ₽)">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Профилактика</span>
+                </div>
+                <h3 class="service-title">Раскоксовка двигателя</h3>
+                <p class="service-desc">
+                  Эффективное восстановление подвижности поршневых колец, снижение расхода масла и выравнивание компрессии.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 3 500 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Раскоксовка двигателя (от 3 500 ₽)">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 3v6M8 14l4-5 4 5M6 20h12" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Топливо</span>
+                </div>
+                <h3 class="service-title">Промывка форсунок</h3>
+                <p class="service-desc">
+                  Восстановление факела распыла, ровная работа на холостых, уверенный запуск и снижение расхода топлива.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 2 500 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Промывка форсунок (от 2 500 ₽)">Выбрать</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAB 2: Двигатель и КПП -->
+        <div id="tab-engine" role="tabpanel" class="tab-panel hidden">
+          <div class="services-grid">
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="4" y="8" width="16" height="10" rx="2" />
+                      <path d="M8 8V5h8v3M2 13h2M20 13h2" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <span class="service-tag hot">Сложные задачи</span>
+                </div>
+                <h3 class="service-title">Капремонт двигателя и ремонт ГБЦ</h3>
+                <p class="service-desc">
+                  Полная дефектовка, восстановление геометрии, переборка ГБЦ, замена цепей/ремней ГРМ с точным соблюдением моментов затяжки.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">по смете</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Капремонт двигателя / ремонт ГБЦ">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="3" />
+                      <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Трансмиссия</span>
+                </div>
+                <h3 class="service-title">Ремонт КПП и замена сцепления</h3>
+                <p class="service-desc">
+                  Замена комплекта сцепления, маховиков, сальников, масла в трансмиссии и ремонт механических коробок передач.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 6 000 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Ремонт КПП / замена сцепления">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M3 12h6l3-6 4 12 2-6h3" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Системы</span>
+                </div>
+                <h3 class="service-title">Топливная и выхлопная системы</h3>
+                <p class="service-desc">
+                  Диагностика и ремонт топливных насосов, магистралей, гофр, глушителей и прокладок выхлопного тракта.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 1 500 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Ремонт топливной / выхлопной системы">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 2v20M4.93 7l14.14 10M19.07 7L4.93 17" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Охлаждение</span>
+                </div>
+                <h3 class="service-title">Система охлаждения</h3>
+                <p class="service-desc">
+                  Замена радиаторов, помп, термостатов, патрубков, опрессовка и промывка системы охлаждения от перегрева.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 1 200 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Ремонт системы охлаждения">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Электрика</span>
+                </div>
+                <h3 class="service-title">Генераторы и стартеры</h3>
+                <p class="service-desc">
+                  Снятие, диагностика зарядки и пуска, ремонт или замена генераторов, стартеров, подшипников и реле-регуляторов.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 2 000 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Ремонт генератора / стартера">Выбрать</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAB 3: Ходовая и рулевое -->
+        <div id="tab-chassis" role="tabpanel" class="tab-panel hidden">
+          <div class="services-grid">
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="9" />
+                      <circle cx="12" cy="12" r="3" />
+                    </svg>
+                  </span>
+                  <span class="service-tag hot">Ходовая</span>
+                </div>
+                <h3 class="service-title">Ремонт подвески</h3>
+                <p class="service-desc">
+                  Диагностика стуков, замена рычагов, сайлентблоков, шаровых опор, ступичных подшипников и стоек стабилизатора.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 1 500 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Ремонт подвески (от 1 500 ₽)">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M12 12l5-2M12 12l-5-2M12 12v6" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Рулевое</span>
+                </div>
+                <h3 class="service-title">Ремонт рулевых реек и ГУР</h3>
+                <p class="service-desc">
+                  Устранение люфтов и течей рулевых реек, замена рулевых тяг, наконечников, насосов ГУР и жидкости гидроусилителя.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 4 000 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Ремонт рулевой рейки / ГУР">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="8" />
+                      <path d="M12 8v4l3 2" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Безопасность</span>
+                </div>
+                <h3 class="service-title">Тормозная система</h3>
+                <p class="service-desc">
+                  Замена колодок и дисков, обслуживание и переборка суппортов, замена тормозных шлангов и тормозной жидкости.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 1 200 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Обслуживание и ремонт тормозной системы">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M7 4h10M7 20h10M9 4l6 4-6 4 6 4-6 4" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Устойчивость</span>
+                </div>
+                <h3 class="service-title">Приводы и амортизаторы</h3>
+                <p class="service-desc">
+                  Замена ШРУСов, пыльников, полуосей, пружин, опорных подшипников и амортизаторов с подбором надёжных комплектующих.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 1 800 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Замена приводов / амортизаторов">Выбрать</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAB 4: Спецработы и сервис -->
+        <div id="tab-special" role="tabpanel" class="tab-panel hidden">
+          <div class="services-grid">
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 3l2.4 4.9L20 9l-4 3.9.9 5.5L12 15.8 7.1 18.4 8 12.9 4 9l5.6-1.1L12 3z" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="service-tag hot">Уникально в Ржеве</span>
+                </div>
+                <h3 class="service-title">Аквабластинг деталей</h3>
+                <p class="service-desc">
+                  Бережная гидроабразивная очистка алюминиевых и металлических узлов (ГБЦ, суппорты, коллекторы) до состояния заводской детали.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price accent">от 1 500 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Аквабластинг деталей (от 1 500 ₽)">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="9" />
+                      <circle cx="12" cy="12" r="4" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Колёса</span>
+                </div>
+                <h3 class="service-title">Шиномонтаж</h3>
+                <p class="service-desc">
+                  Сезонная переобувка, балансировка колёс, ремонт проколов и бережный монтаж с проверкой давления и крепежа.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 1 600 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Шиномонтаж (от 1 600 ₽)">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Климат</span>
+                </div>
+                <h3 class="service-title">Автокондиционеры</h3>
+                <p class="service-desc">
+                  Проверка герметичности, вакуумирование, заправка фреоном и ремонт компрессоров, трубок и радиаторов кондиционера.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">от 2 500 ₽</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Заправка и ремонт автокондиционера">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                    </svg>
+                  </span>
+                  <span class="service-tag">Под ключ</span>
+                </div>
+                <h3 class="service-title">Подбор и заказ запчастей</h3>
+                <p class="service-desc">
+                  Быстрый подбор по VIN с проверкой совместимости — не нужно тратить время на поиски и рисковать с неподходящей деталью.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">быстрый заказ</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Подбор и заказ запчастей по VIN">Выбрать</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <span class="service-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M1 15h15V6H1v9zm15 0h5l2-4v-3h-7v7z" stroke-linejoin="round" />
+                      <circle cx="6" cy="18" r="2" />
+                      <circle cx="18" cy="18" r="2" />
+                    </svg>
+                  </span>
+                  <span class="service-tag hot">Свой буксир</span>
+                </div>
+                <h3 class="service-title">Помощь с буксировкой авто</h3>
+                <p class="service-desc">
+                  Автомобиль заглох или не на ходу? Поможем бережно доставить машину на собственном буксире/прицепе прямо в бокс FIXHUB.
+                </p>
+              </div>
+              <div class="service-foot">
+                <span class="service-price">по договорённости</span>
+                <button type="button" class="service-pick-btn" data-open-booking data-issue="Нужна помощь с буксировкой авто в сервис">Выбрать</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. INTERACTIVE COST CALCULATOR
+         ===================================================================== -->
+    <section id="calculator" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Онлайн-калькулятор</span>
+            <h2 class="section-title">Рассчитайте ориентировочную стоимость работ</h2>
+          </div>
+          <p class="section-desc">
+            Выберите категорию авто и отметьте нужные позиции — сумма пересчитается мгновенно, а расчёт можно в один клик отправить нам в Telegram.
+          </p>
+        </div>
+
+        <div class="calc-layout" data-reveal>
+          <div class="calc-steps">
+            <!-- Step 1: Car Category -->
+            <div class="calc-panel">
+              <div class="step-header">
+                <span class="step-num">1</span>
+                <h3 class="step-title">Категория автомобиля</h3>
+              </div>
+
+              <div class="calc-class-grid">
+                <button
+                  type="button"
+                  class="calc-class-btn is-active"
+                  data-class-name="Легковой"
+                  data-multiplier="1.0"
+                >
+                  <span class="calc-class-name">Легковой</span>
+                  <span class="calc-class-sub">Седан, хэтчбек, универсал</span>
+                  <span class="calc-class-mult">Базовый тариф ×1.0</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="calc-class-btn"
+                  data-class-name="Кроссовер"
+                  data-multiplier="1.2"
+                >
+                  <span class="calc-class-name">Кроссовер</span>
+                  <span class="calc-class-sub">SUV и внедорожники</span>
+                  <span class="calc-class-mult">Коэффициент ×1.2</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="calc-class-btn"
+                  data-class-name="Коммерческий / сложный проект"
+                  data-multiplier="1.4"
+                >
+                  <span class="calc-class-name">Коммерческий / проект</span>
+                  <span class="calc-class-sub">Микроавтобус или сложный ремонт</span>
+                  <span class="calc-class-mult">Коэффициент ×1.4</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 2: Checkboxes -->
+            <div class="calc-panel">
+              <div class="step-header">
+                <span class="step-num">2</span>
+                <h3 class="step-title">Выберите нужные работы</h3>
+              </div>
+
+              <div class="calc-services-grid">
+                <label class="calc-service-label">
+                  <span class="calc-service-left">
+                    <input
+                      type="checkbox"
+                      class="calc-service-input sr-only"
+                      data-name="Замена масла"
+                      data-price="800"
+                      checked
+                    />
+                    <span class="calc-checkbox-box">
+                      <svg class="calc-checkbox-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2">
+                        <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </span>
+                    <span>
+                      <span class="calc-item-name">Замена масла</span>
+                      <span class="calc-item-time">ДВС + фильтр</span>
+                    </span>
+                  </span>
+                  <span class="calc-item-price">от 800 ₽</span>
+                </label>
+
+                <label class="calc-service-label">
+                  <span class="calc-service-left">
+                    <input
+                      type="checkbox"
+                      class="calc-service-input sr-only"
+                      data-name="Компьютерная диагностика"
+                      data-price="1000"
+                    />
+                    <span class="calc-checkbox-box">
+                      <svg class="calc-checkbox-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2">
+                        <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </span>
+                    <span>
+                      <span class="calc-item-name">Компьютерная диагностика</span>
+                      <span class="calc-item-time">Все блоки ЭБУ</span>
+                    </span>
+                  </span>
+                  <span class="calc-item-price">от 1 000 ₽</span>
+                </label>
+
+                <label class="calc-service-label">
+                  <span class="calc-service-left">
+                    <input
+                      type="checkbox"
+                      class="calc-service-input sr-only"
+                      data-name="Эндоскопия двигателя"
+                      data-price="2000"
+                    />
+                    <span class="calc-checkbox-box">
+                      <svg class="calc-checkbox-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2">
+                        <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </span>
+                    <span>
+                      <span class="calc-item-name">Эндоскопия двигателя</span>
+                      <span class="calc-item-time">Осмотр цилиндров HD</span>
+                    </span>
+                  </span>
+                  <span class="calc-item-price">от 2 000 ₽</span>
+                </label>
+
+                <label class="calc-service-label">
+                  <span class="calc-service-left">
+                    <input
+                      type="checkbox"
+                      class="calc-service-input sr-only"
+                      data-name="Ремонт подвески"
+                      data-price="1500"
+                    />
+                    <span class="calc-checkbox-box">
+                      <svg class="calc-checkbox-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2">
+                        <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </span>
+                    <span>
+                      <span class="calc-item-name">Ремонт подвески</span>
+                      <span class="calc-item-time">Осмотр и замена узлов</span>
+                    </span>
+                  </span>
+                  <span class="calc-item-price">от 1 500 ₽</span>
+                </label>
+
+                <label class="calc-service-label">
+                  <span class="calc-service-left">
+                    <input
+                      type="checkbox"
+                      class="calc-service-input sr-only"
+                      data-name="Заправка кондиционера"
+                      data-price="2500"
+                    />
+                    <span class="calc-checkbox-box">
+                      <svg class="calc-checkbox-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2">
+                        <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </span>
+                    <span>
+                      <span class="calc-item-name">Заправка кондиционера</span>
+                      <span class="calc-item-time">Вакуумирование + фреон</span>
+                    </span>
+                  </span>
+                  <span class="calc-item-price">от 2 500 ₽</span>
+                </label>
+
+                <label class="calc-service-label">
+                  <span class="calc-service-left">
+                    <input
+                      type="checkbox"
+                      class="calc-service-input sr-only"
+                      data-name="Шиномонтаж"
+                      data-price="1600"
+                    />
+                    <span class="calc-checkbox-box">
+                      <svg class="calc-checkbox-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2">
+                        <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </span>
+                    <span>
+                      <span class="calc-item-name">Шиномонтаж</span>
+                      <span class="calc-item-time">Переобувка и балансировка</span>
+                    </span>
+                  </span>
+                  <span class="calc-item-price">от 1 600 ₽</span>
+                </label>
+
+                <label class="calc-service-label">
+                  <span class="calc-service-left">
+                    <input
+                      type="checkbox"
+                      class="calc-service-input sr-only"
+                      data-name="Аквабластинг деталей"
+                      data-price="1500"
+                    />
+                    <span class="calc-checkbox-box">
+                      <svg class="calc-checkbox-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2">
+                        <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </span>
+                    <span>
+                      <span class="calc-item-name">Аквабластинг</span>
+                      <span class="calc-item-time">Очистка деталей до блеска</span>
+                    </span>
+                  </span>
+                  <span class="calc-item-price">от 1 500 ₽</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sticky Summary Card -->
+          <div class="calc-summary">
+            <div class="calc-summary-head">
+              <span class="calc-summary-tag">Предварительная смета</span>
+              <span class="calc-live-pill">Онлайн</span>
+            </div>
+
+            <div class="calc-meta-block">
+              <div class="calc-meta-label">Категория автомобиля</div>
+              <div id="calcClassText" class="calc-meta-val">Легковой (×1.0)</div>
+            </div>
+
+            <div class="calc-meta-block">
+              <div class="calc-meta-label">Выбранные работы</div>
+              <div id="calcSelectedChips" class="calc-chips"></div>
+            </div>
+
+            <div class="calc-total-box">
+              <span class="calc-total-label">Ориентировочно</span>
+              <span id="calcTotalPrice" class="calc-total-price">от 800 ₽</span>
+            </div>
+
+            <div class="calc-actions">
+              <a
+                id="calcTelegramBtn"
+                href="https://t.me/+79956921269"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-telegram btn-full"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
+                </svg>
+                <span>Отправить расчёт в Telegram</span>
+              </a>
+
+              <button id="calcModalBtn" type="button" class="btn btn-secondary btn-full">
+                Оставить заявку на сайте
+              </button>
+            </div>
+
+            <p class="calc-note">
+              Точная смета фиксируется после осмотра автомобиля. Никаких скрытых работ без согласования.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. WHY TRUST FIXHUB (ADVANTAGES)
+         ===================================================================== -->
+    <section id="advantages" class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Почему доверяют FIXHUB</span>
+            <h2 class="section-title">Решаем проблемы, а не навязываем лишний ремонт</h2>
+          </div>
+          <p class="section-desc">
+            100% положительных отзывов клиентов по качеству ремонта, отношению мастеров и соблюдению сроков.
+          </p>
+        </div>
+
+        <div class="advantages-grid">
+          <article class="adv-card" data-reveal>
+            <span class="adv-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 3l7 4v5c0 4.5-3 8.2-7 9.5C8 20.2 5 16.5 5 12V7l7-4z" stroke-linejoin="round" />
+                <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <h3 class="adv-title">Честная диагностика без навязывания</h3>
+            <p class="adv-text">
+              Показываем реальное состояние узлов, объясняем простым языком, что нужно срочно, а что ещё спокойно походит.
+            </p>
+          </article>
+
+          <article class="adv-card" data-reveal>
+            <span class="adv-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14.7 6.3a4 4 0 0 0 5 5l-9.2 9.2a2.1 2.1 0 0 1-3-3l9.2-9.2a4 4 0 0 0-2-2Z" />
+              </svg>
+            </span>
+            <h3 class="adv-title">Берёмся за сложные Ford и Peugeot</h3>
+            <p class="adv-text">
+              Знаем технические нюансы сложных моторов Ford и капризных систем Peugeot (включая 508), от которых часто отказываются другие сервисы.
+            </p>
+          </article>
+
+          <article class="adv-card" data-reveal>
+            <span class="adv-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+              </svg>
+            </span>
+            <h3 class="adv-title">Быстрый заказ запчастей</h3>
+            <p class="adv-text">
+              Сами подбираем проверенные запчасти по VIN и оперативно привозим их в бокс, чтобы машина не простаивала неделями.
+            </p>
+          </article>
+
+          <article class="adv-card" data-reveal>
+            <span class="adv-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 15h15V6H1v9zm15 0h5l2-4v-3h-7v7z" stroke-linejoin="round" />
+                <circle cx="6" cy="18" r="2" />
+                <circle cx="18" cy="18" r="2" />
+              </svg>
+            </span>
+            <h3 class="adv-title">Собственный буксир и прицеп</h3>
+            <p class="adv-text">
+              Если машина не заводится или встала на дороге, поможем доставить её прямо в наш бокс на собственном буксире.
+            </p>
+          </article>
+
+          <article class="adv-card" data-reveal>
+            <span class="adv-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 3l2.4 4.9L20 9l-4 3.9.9 5.5L12 15.8 7.1 18.4 8 12.9 4 9l5.6-1.1L12 3z" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <h3 class="adv-title">Аквабластинг и современное оборудование</h3>
+            <p class="adv-text">
+              Используем профессиональные сканеры, HD-эндоскопию и установку аквабластинга для бережной очистки деталей до идеала.
+            </p>
+          </article>
+
+          <article class="adv-card" data-reveal>
+            <span class="adv-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="7" cy="8" r="2" />
+                <circle cx="17" cy="8" r="2" />
+                <circle cx="12" cy="5.5" r="2" />
+                <path d="M12 12c-3.5 0-6 2.3-6 5a2.5 2.5 0 002.5 2.5h7A2.5 2.5 0 0018 17c0-2.7-2.5-5-6-5z" />
+              </svg>
+            </span>
+            <h3 class="adv-title">Просторная парковка и pet-friendly</h3>
+            <p class="adv-text">
+              Огромная удобная парковка на Зубцовском шоссе, бесплатный Wi-Fi, скидки льготным категориям и к нам можно приехать с собакой.
+            </p>
+          </article>
+        </div>
+
+        <!-- Workshop & Brands Showcase Strip -->
+        <div class="workshop-banner" data-reveal>
+          <div class="workshop-photo-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1771340012378-3c86cb649193?auto=format&fit=crop&w=1200&q=85"
+              alt="Работа мастеров с двигателем и узлами автомобиля в автосервисе"
+              class="workshop-photo"
+            />
+          </div>
+          <div class="workshop-content">
+            <span class="eyebrow">Мультибренд и комфорт</span>
+            <h3 class="workshop-title">Обслуживаем европейские, японские, корейские, китайские и отечественные авто</h3>
+            <p class="workshop-text">
+              Принимаем любые удобные способы оплаты и предоставляем скидки льготным категориям граждан. Доводим сложные ремонты и нестандартные проекты до результата.
+            </p>
+            <div class="pill-list">
+              <span class="pill accent">Экспертиза Ford &amp; Peugeot</span>
+              <span class="pill">Карта и СБП</span>
+              <span class="pill">Наличные и безнал</span>
+              <span class="pill">Скидки льготникам</span>
+              <span class="pill">Wi-Fi</span>
+              <span class="pill">Можно с собакой</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. REAL CLIENT REVIEWS (YANDEX MAPS 5.0)
+         ===================================================================== -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Отзывы клиентов · 5.0</span>
+            <h2 class="section-title">100% положительных отзывов на Яндекс.Картах</h2>
+          </div>
+          <a
+            href="https://yandex.ru/maps/?ll=34.350345%2C56.239503&z=16&pt=34.350345,56.239503&text=%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%20FIXHUB%20%D0%A0%D0%B6%D0%B5%D0%B2"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary btn-sm"
+          >
+            <span>Смотреть все отзывы в Яндексе</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M7 17L17 7M8 7h9v9" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <!-- Review 1: Алексей -->
+          <article class="review-card" data-reveal>
+            <div>
+              <div class="review-top">
+                <span class="review-badge">Яндекс.Карты · 5.0</span>
+                <span class="review-stars" aria-label="Оценка 5 из 5">★★★★★</span>
+              </div>
+              <p class="review-text">
+                «Обращался уже не первый раз — делали и подвеску, и сложный капитальный ремонт. Очень выручили, когда машина встала: ребята сами помогли притащить авто на буксире в сервис. Отлично разбираются в сложных Ford, запчасти заказывают быстро, всё чётко и по делу.»
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="review-avatar">АЛ</span>
+              <div>
+                <div class="review-name">Алексей</div>
+                <div class="review-car">Капремонт, подвеска и буксир · Ford</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Review 2: Елена Смирнова -->
+          <article class="review-card" data-reveal>
+            <div>
+              <div class="review-top">
+                <span class="review-badge">Яндекс.Карты · 5.0</span>
+                <span class="review-stars" aria-label="Оценка 5 из 5">★★★★★</span>
+              </div>
+              <p class="review-text">
+                «Долго мучилась с ошибками на Peugeot 508 — в других местах только разводили руками или предлагали менять всё подряд. В FIXHUB провели точную диагностику, сразу нашли настоящую причину и устранили без лишних трат. Чувствуется глубокое знание марки и человеческое отношение!»
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="review-avatar">ЕС</span>
+              <div>
+                <div class="review-name">Елена Смирнова</div>
+                <div class="review-car">Точная диагностика · Peugeot 508</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Review 3: Игорь Смирнов -->
+          <article class="review-card" data-reveal>
+            <div>
+              <div class="review-top">
+                <span class="review-badge">Яндекс.Карты · 5.0</span>
+                <span class="review-stars" aria-label="Оценка 5 из 5">★★★★★</span>
+              </div>
+              <p class="review-text">
+                «Отличный автосервис во Ржеве! Всё делают быстро, аккуратно и по честным ценам без накруток. Видно, что мастера реально болеют за результат и умеют доводить даже нестандартные сложные проекты до ума. Рекомендую всем знакомым.»
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="review-avatar">ИС</span>
+              <div>
+                <div class="review-name">Игорь Смирнов</div>
+                <div class="review-car">Скорость, честные цены и сложные проекты</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. CONTACTS & INTERACTIVE YANDEX MAP
+         ===================================================================== -->
+    <section id="contacts" class="section section-alt">
+      <div class="container">
+        <div class="contacts-grid" data-reveal>
+          <div class="contacts-info">
+            <div>
+              <span class="eyebrow">Контакты и заезд</span>
+              <h2 class="section-title">Ждём вас в&nbsp;FIXHUB на&nbsp;Зубцовском шоссе</h2>
+
+              <div class="contact-rows">
+                <div class="contact-row">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 21s7-5.7 7-11a7 7 0 10-14 0c0 5.3 7 11 7 11z" />
+                      <circle cx="12" cy="10" r="2.5" />
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="contact-label">Адрес автосервиса</div>
+                    <div class="contact-val">г. Ржев, Зубцовское шоссе, 99</div>
+                    <div class="contact-sub">Район остановки «Мясокомбинат» · Огромная удобная парковка</div>
+                  </div>
+                </div>
+
+                <div class="contact-row">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z" />
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="contact-label">Телефон и запись</div>
+                    <a href="tel:+79956921269" class="contact-val contact-val-phone">+7 (995) 692-12-69</a>
+                    <div class="contact-sub">Консультация, запись в бокс и вызов буксира</div>
+                  </div>
+                </div>
+
+                <div class="contact-row">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="2" y="5" width="20" height="14" rx="3" />
+                      <path d="M2 10h20M6 15h4" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="contact-label">Оплата и удобства</div>
+                    <div class="contact-val">Карта · СБП · Наличные · Безнал</div>
+                    <div class="contact-sub">Скидки льготным категориям, Wi-Fi, pet-friendly (можно с собакой)</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-actions">
+              <div class="messengers-row">
+                <a
+                  href="https://t.me/+79956921269"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-telegram"
+                >
+                  <span>Telegram</span>
+                </a>
+                <a
+                  href="https://wa.me/79956921269"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp"
+                >
+                  <span>WhatsApp</span>
+                </a>
+              </div>
+
+              <a
+                href="https://yandex.ru/maps/?ll=34.350345%2C56.239503&z=16&pt=34.350345,56.239503&text=%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%20FIXHUB%20%D0%A0%D0%B6%D0%B5%D0%B2"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-full"
+              >
+                <span>Построить маршрут в Яндекс.Картах</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Yandex Map (56.239503, 34.350345 -> lon,lat 34.350345,56.239503) -->
+          <div class="map-card">
+            <div class="map-frame-wrap">
+              <iframe
+                title="Автосервис FIXHUB на Яндекс.Картах — г. Ржев, Зубцовское шоссе, 99"
+                src="https://yandex.ru/map-widget/v1/?ll=34.350345%2C56.239503&z=16&pt=34.350345,56.239503,pm2orm"
+                class="map-iframe"
+                allowfullscreen
+              ></iframe>
+            </div>
+
+            <div class="map-footer">
+              <div>
+                <div class="map-footer-brand">
+                  <span>FIXHUB · г. Ржев</span>
+                  <span class="map-footer-score">★ 5.0 · Хорошее место 2026</span>
+                </div>
+                <div class="map-footer-addr">Зубцовское шоссе, 99 (ост. «Мясокомбинат»)</div>
+              </div>
+              <a
+                href="https://yandex.ru/maps/?ll=34.350345%2C56.239503&z=16&pt=34.350345,56.239503&text=%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%20FIXHUB%20%D0%A0%D0%B6%D0%B5%D0%B2"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="map-footer-link"
+              >
+                Открыть в Яндексе →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       FOOTER
+       ======================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-name">FIX<span>HUB</span></div>
+        <p class="footer-copy" style="margin-top:4px;">
+          г. Ржев, Зубцовское шоссе, 99 · +7 (995) 692-12-69
+        </p>
+      </div>
+      <div class="footer-copy">
+        © 2026 Автосервис FIXHUB · Демо-версия сайта
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Fixed Bottom Action Bar -->
+  <div class="mobile-bottom-bar">
+    <div class="mobile-bar-grid">
+      <a href="tel:+79956921269" class="btn btn-secondary btn-sm">
+        <span>Позвонить</span>
+      </a>
+      <button
+        type="button"
+        class="btn btn-primary btn-sm"
+        data-open-booking
+        data-issue="Запись на диагностику"
+      >
+        <span>Записаться</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       8. BOOKING MODAL
+       ======================================================================= -->
+  <div
+    id="bookingModal"
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="bookingModalTitle"
+    aria-hidden="true"
+  >
+    <div id="bookingBackdrop" class="modal-backdrop"></div>
+
+    <div class="modal-dialog">
+      <button type="button" class="close-icon-btn modal-close" data-close-modal aria-label="Закрыть окно">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <!-- Form State -->
+      <div id="bookingFormWrap">
+        <div class="modal-eyebrow">Запись в FIXHUB</div>
+        <h3 id="bookingModalTitle" class="modal-title">Записаться на диагностику</h3>
+        <p class="modal-desc">
+          Оставьте контакты — мастер перезвонит, уточнит симптомы и подберёт удобное время в боксе.
+        </p>
+
+        <form id="bookingForm" class="form-stack">
+          <div>
+            <label for="bookingName" class="form-label">Ваше имя *</label>
+            <input
+              id="bookingName"
+              name="name"
+              type="text"
+              required
+              placeholder="Например, Алексей"
+              class="form-input"
+            />
+          </div>
+
+          <div>
+            <label for="bookingCar" class="form-label">Марка и модель авто</label>
+            <input
+              id="bookingCar"
+              name="car"
+              type="text"
+              placeholder="Например, Ford Focus / Peugeot 508"
+              class="form-input"
+            />
+          </div>
+
+          <div>
+            <label for="bookingPhone" class="form-label">Телефон *</label>
+            <input
+              id="bookingPhone"
+              name="phone"
+              type="tel"
+              required
+              placeholder="+7 (995) 692-12-69"
+              class="form-input"
+            />
+          </div>
+
+          <div>
+            <label for="bookingIssue" class="form-label">Что беспокоит / нужная услуга</label>
+            <textarea
+              id="bookingIssue"
+              name="issue"
+              rows="3"
+              placeholder="Замена масла, диагностика, стук в подвеске, нужен буксир..."
+              class="form-input"
+            ></textarea>
+          </div>
+
+          <button id="bookingSubmitBtn" type="submit" class="btn btn-primary btn-full">
+            Отправить заявку
+          </button>
+        </form>
+      </div>
+
+      <!-- Success State -->
+      <div id="bookingSuccessWrap" class="success-box modal-hidden">
+        <div class="success-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6">
+            <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+
+        <h3 class="modal-title" style="margin-top:16px;">Заявка принята!</h3>
+        <p class="modal-desc" style="margin-top:8px;">
+          В рабочей версии сайта заявки мгновенно прилетают мастеру FIXHUB в Telegram или WhatsApp.
+        </p>
+
+        <div id="bookingSuccessDetails" class="success-details"></div>
+
+        <button id="bookingResetBtn" type="button" class="btn btn-primary btn-full" style="margin-top:20px;">
+          Вернуться на сайт
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Strictly Relative Script -->
+  <script src="./script.js"></script>
+</body>
+</html>
